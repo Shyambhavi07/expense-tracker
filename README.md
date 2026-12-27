@@ -1,54 +1,26 @@
-\# Expense Tracker API
-
-
+# Expense Tracker API
 
 REST API to manage daily expenses.
 
-
-
-\## Tech Stack
-
+## Tech Stack
 Java 25, Spring Boot 4, Spring Data JPA, Oracle Database, Maven
 
+## Features
+- Add, view, update and delete expenses
+- Input validation
 
-
-\## Features
-
-\- Add, view, update and delete expenses
-
-\- Input validation
-
-
-
-\## API
-
+## API
 | Method | URL | Action |
-
 |---|---|---|
-
 | GET | /expenses | View all |
-
 | POST | /expenses | Add |
-
 | PUT | /expenses/{id} | Update |
-
 | DELETE | /expenses/{id} | Delete |
 
+## Run Locally
+1. Create an Oracle user named `expense_user`.
+2. Create `secret.properties` in the project root with `spring.datasource.password=your_password`
+3. Run `ExpenseTrackerApplication`.
 
-
-\## Run Locally
-
-1\. Create an Oracle user for the app.
-
-2\. Create `secret.properties` in the project root:
-
-&#x20;  `spring.datasource.password=your\_password`
-
-3\. Run `ExpenseTrackerApplication`.
-
-
-
-\## Planned
-
+## Planned
 Login, React frontend, AI expense categories
-
